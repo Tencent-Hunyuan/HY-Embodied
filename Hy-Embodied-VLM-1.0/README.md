@@ -19,8 +19,7 @@ Hy-Embodied-VLM-1.0/
 │       ├── pyproject.toml
 │       ├── serve.sh        ← one-shot server launcher
 │       ├── example_client.py  ← OpenAI-SDK client demo
-│       ├── README.md
-│       └── requirements.txt
+│       └── README.md
 ├── figures/                ← teaser images referenced from root README
 ├── LICENSE                 ← Apache-2.0
 └── requirements.txt        ← top-level pins (Python / PyTorch)
