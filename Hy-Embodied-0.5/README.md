@@ -75,7 +75,7 @@ pip install -r requirements.txt
 1. **Clone the repository:**
 ```bash
 git clone https://github.com/Tencent-Hunyuan/HY-Embodied
-cd HY-Embodied/
+cd HY-Embodied/Hy-Embodied-0.5/
 ```
 
 2. **Install dependencies:**
