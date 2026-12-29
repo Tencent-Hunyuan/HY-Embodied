@@ -60,7 +60,11 @@ try:
 except ImportError:
     _TIMM_AVAILABLE = False
 
-from flash_attn import flash_attn_func, flash_attn_varlen_func
+try:
+    from flash_attn import flash_attn_func, flash_attn_varlen_func
+except ImportError:
+    flash_attn_func = None
+    flash_attn_varlen_func = None
 
 from .configuration_hunyuan_vl_mot import HunYuanVLMoTConfig
 
@@ -75,8 +79,8 @@ HY_VL_MOT_LATENT_TOKEN_ID = 120690
 # Flash Attention — required for MoT varlen mechanism
 # ============================================================================
 
-# flash_attn_varlen_func is imported at module level
-_FLASH_ATTN_AVAILABLE = True
+# flash_attn_varlen_func is imported at module level when flash-attn is installed
+_FLASH_ATTN_AVAILABLE = flash_attn_varlen_func is not None
 
 
 def _check_flash_attn():
